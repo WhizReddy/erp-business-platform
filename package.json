@@ -22,7 +22,7 @@
     "@cap-js/postgres": "^2.3.0",
     "@sap/cds": ">=9.5",
     "@sap/xssec": "^4",
-    "express": "^4"
+    "express": "^5"
   },
   "devDependencies": {
     "@cap-js/cds-test": "^0 || ^1",
